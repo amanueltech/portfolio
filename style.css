@@ -115,21 +115,23 @@
 
 .home-third-div {
     padding-top: 55px;
+    justify-content: space-between;
     display: flex;
 }
 
 .home-fourth-div {
-    margin-left: 350px;
+    padding-right: 90px;
 }
 
 .about-first-div {
     display: flex;
+    justify-content: space-between;
     border-bottom: 1px solid rgb(1, 1, 80);
     padding-bottom: 60px;
+
 }
 
 .about-second-div {
-    margin-left: 260px;
     border-top: 1px solid rgb(1, 1, 80);
     padding-right: 140px;
     margin-top: 50px;
@@ -137,12 +139,13 @@
 
 .about-third-div {
     display: flex;
+    justify-content: space-between;
     padding-top: 10px;
     padding-bottom: 20px;
 }
 
 .about-fourth-div {
-    margin-left: 300px;
+    padding-right: 60px;
 }
 
 .extra-largee {
@@ -166,11 +169,13 @@
 
 .projects-third-div {
     display: flex;
-    gap: 150px;
+    justify-content: space-between;
     border-top: 1px solid rgb(1, 1, 80);
     border-bottom: 1px solid rgb(1, 1, 80);
     padding-top: 15px;
     padding-bottom: 20px;
+    padding-left: 60px;
+    padding-right: 60px;
 }
 
 .projects-second-p {
@@ -179,10 +184,12 @@
 
 .projects-fourth-div {
     display: flex;
-    gap: 150px;
+    justify-content: space-between;
     border-bottom: 1px solid rgb(1, 1, 80);
     padding-top: 15px;
     padding-bottom: 20px;
+    padding-left: 60px;
+    padding-right: 60px;
 }
 
 .projects-third-p {
@@ -206,6 +213,7 @@
 
 .contact-first-div {
     display: flex;
+    justify-content: space-between;
     border-bottom: 1px solid rgb(1, 1, 80);
     padding-bottom: 80px;
 }
@@ -225,7 +233,22 @@
     color: rgb(1, 1, 80);
 }
 
-.contact-second-div {
+.button3 {
+    background-color: rgb(1, 1, 80);
+    color: lightyellow;
+    padding: 8px;
+    margin-top: 8px;
+    border-color: rgb(1, 1, 80);
+    border-width: 1px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: lightyellow;
+    color: rgb(1, 1, 80);
+}
+
+.contact-third-div {
     padding-right: 60px;
 }
 
@@ -251,4 +274,12 @@ textarea {
     border-radius: 5px;
     box-sizing: border-box;
     resize: vertical;
+}
+
+.about-third-divv {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 20px;
 }
