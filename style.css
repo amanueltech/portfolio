@@ -1,0 +1,254 @@
+* {
+    background-color: lightyellow;
+    color: rgb(1, 1, 80);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 60px;
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-bottom: 5px;
+}
+
+.nav {
+    text-align: right;
+    padding: 8px 16px;
+    margin-top: 7px;
+}
+
+.nav button {
+    border: none;
+    cursor: pointer;
+}
+
+.nav button:hover,
+.nav button.active {
+    color: orangered;
+    border-bottom: 1px solid orangered;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 60px;
+    border-top: 1px solid rgb(1, 1, 80);
+    padding-top: 5px;
+    font-size: small;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 1px solid rgb(1, 1, 80);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    margin-left: auto;
+}
+
+.small {
+    font-size: small;
+    color: orangered;
+}
+
+.extra-large {
+    font-size: 100px;
+    margin-top: -10px;
+}
+
+.section {
+    padding: 60px;
+}
+
+.home-first-p {
+    font-size: large;
+    margin-top: -75px;
+}
+
+.home-first-div {
+    display: flex;
+}
+
+.home-second-div {
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-bottom: 60px;
+}
+
+.home-buttons {
+    padding-top: 90px;
+}
+
+.home-buttons button {
+    padding: 8px;
+    border-color: rgb(1, 1, 80);
+    border-width: 1px;
+    cursor: pointer;
+}
+
+.button1 {
+    background-color: rgb(1, 1, 80);
+    color: lightyellow;
+    margin-right: 8px;
+}
+
+.button1:hover {
+    background-color: lightyellow;
+    color: rgb(1, 1, 80);
+}
+
+.button2:hover {
+    background-color: rgb(1, 1, 80);
+    color: lightyellow;
+}
+
+.large {
+    font-size: 85px;
+}
+
+.home-third-div {
+    padding-top: 55px;
+    display: flex;
+}
+
+.home-fourth-div {
+    margin-left: 350px;
+}
+
+.about-first-div {
+    display: flex;
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-bottom: 60px;
+}
+
+.about-second-div {
+    margin-left: 260px;
+    border-top: 1px solid rgb(1, 1, 80);
+    padding-right: 140px;
+    margin-top: 50px;
+}
+
+.about-third-div {
+    display: flex;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+
+.about-fourth-div {
+    margin-left: 300px;
+}
+
+.extra-largee {
+    font-size: 120px;
+    margin-top: -10px;
+}
+
+.about-first-p {
+    font-size: x-large;
+    margin-top: -100px;
+}
+
+.projects-first-div {
+    padding-bottom: 30px;
+}
+
+.projects-first-p {
+    font-size: x-large;
+    margin-top: -70px;
+}
+
+.projects-third-div {
+    display: flex;
+    gap: 150px;
+    border-top: 1px solid rgb(1, 1, 80);
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+.projects-second-p {
+    margin-left: 250px;
+}
+
+.projects-fourth-div {
+    display: flex;
+    gap: 150px;
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+.projects-third-p {
+    font-weight: bold;
+    font-size: large;
+}
+
+.no-decoration {
+    text-decoration: none;
+    border-bottom: 1px solid rgb(1, 1, 80);
+}
+
+.no-decoration:hover {
+    border-bottom: 2px solid rgb(1, 1, 80);
+}
+
+.contactt-first-p {
+    font-size: x-large;
+    margin-top: -110px;
+}
+
+.contact-first-div {
+    display: flex;
+    border-bottom: 1px solid rgb(1, 1, 80);
+    padding-bottom: 80px;
+}
+
+.button3 {
+    background-color: rgb(1, 1, 80);
+    color: lightyellow;
+    padding: 8px;
+    margin-top: 8px;
+    border-color: rgb(1, 1, 80);
+    border-width: 1px;
+    cursor: pointer;
+}
+
+.button3:hover {
+    background-color: lightyellow;
+    color: rgb(1, 1, 80);
+}
+
+.contact-second-div {
+    padding-right: 60px;
+}
+
+.input {
+    border-radius: 5px;
+    border: 2px solid rgb(1, 1, 80);
+    width: 400px;
+    height: 30px;
+}
+
+.no-decoration-two {
+    text-decoration: none;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+textarea {
+    width: 400px;
+    border: 2px solid rgb(1, 1, 80);
+    border-radius: 5px;
+    box-sizing: border-box;
+    resize: vertical;
+}
